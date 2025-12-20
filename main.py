@@ -12,7 +12,7 @@ shopping_list = {
 
 print("Lista zakupów")
 for shop, products in shopping_list.items():  
-    text = (f'Idę do {shop}, i kupuję tu następujące rzeczy:  {products}')
+    text = (f'Idę do {shop.title()}, i kupuję tu następujące rzeczy:  {products.title()}')
     print(text)
 x = len(shopping_list)
 print(f"W sumie kupuję {x} produktów.")

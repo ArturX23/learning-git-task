@@ -9,3 +9,10 @@ shopping_list = {
     "metalowy": "śrubki",
     "rowerowy": "dętka"                                 
 }
+
+print("Lista zakupów")
+for shop, products in shopping_list.items():  
+    text = (f'Idę do {shop}, i kupuję tu następujące rzeczy:  {products}')
+    print(text)
+x = len(shopping_list)
+print(f"W sumie kupuję {x} produktów.")

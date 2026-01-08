@@ -16,3 +16,5 @@ for shop, products in shopping_list.items():
     print(text)
 x = len(shopping_list)
 print(f"W sumie kupuję {x} produktów.")
+
+print("Wszystkiego Najlepszego w Nowym Roku!")
